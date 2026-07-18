@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../Python"
+		},
+		{
+			"path": "../Annclassification"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"python-envs.defaultEnvManager": "ms-python.python:system"
+	}
+}
